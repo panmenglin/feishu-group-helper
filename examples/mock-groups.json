@@ -1,0 +1,26 @@
+[
+  {
+    "chat_id": "oc_5055027af4b7fc05e071ae2893b1edb7",
+    "name": "GoGoGo",
+    "member_count": 5,
+    "added_at": "2026-01-15T10:00:00Z",
+    "removed_at": null,
+    "status": "active"
+  },
+  {
+    "chat_id": "oc_abc123def456",
+    "name": "测试群",
+    "member_count": 12,
+    "added_at": "2026-02-01T08:30:00Z",
+    "removed_at": null,
+    "status": "active"
+  },
+  {
+    "chat_id": "oc_oldgroup789",
+    "name": "已退出的群",
+    "member_count": 3,
+    "added_at": "2025-11-01T14:20:00Z",
+    "removed_at": "2026-01-10T09:15:00Z",
+    "status": "removed"
+  }
+]

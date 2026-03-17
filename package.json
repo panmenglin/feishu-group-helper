@@ -1,0 +1,13 @@
+{
+  "name": "feishu-group-helper",
+  "version": "1.0.0",
+  "description": "飞书群管理 Skill - 维护群信息、处理群事件、发送群消息",
+  "main": "scripts/groupManager.js",
+  "keywords": ["feishu", "group", "manager", "openclaw", "skill"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
